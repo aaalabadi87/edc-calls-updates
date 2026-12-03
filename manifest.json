@@ -1,9 +1,9 @@
 {
-  "notes": "v1.0.3: قوائم زجاجية منبثقة من الزر، تحديث إجباري آمن، ودجت، وإصلاحات.",
-  "apkUrl": "https://github.com/aaalabadi87/edc-calls-updates/releases/download/v1.0.3/edc-calls-arm64.apk",
-  "versionCode": 4,
-  "sha256": "c47ce172f3754cc6a439054970dbac1abdd0690710716675eaecd8e775ed0446",
-  "versionName": "1.0.3",
-  "publishedAt": "2026-12-03T09:17:25.448Z",
-  "minVersionCode": 4
+  "versionName": "1.0.4",
+  "versionCode": 5,
+  "minVersionCode": 5,
+  "apkUrl": "https://github.com/aaalabadi87/edc-calls-updates/releases/download/v1.0.4/edc-calls-arm64.apk",
+  "sha256": "43560f19028f6effb645a829d97a4c46461708c5c535e4134f131a0536c45504",
+  "notes": "v1.0.4: قوائم زجاجية منبثقة، تحديث آمن من GitHub، السماح بالتثبيت داخل التطبيق، ويدجت، المشاركون في المكالمة، مؤشر الكتابة والبحث في الدردشة، إعادة تنظيم الإعدادات.",
+  "publishedAt": "2026-12-03T13:30:00.000Z"
 }
