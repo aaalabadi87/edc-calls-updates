@@ -1,10 +1,10 @@
 {
-  "versionName": "1.2.1",
-  "versionCode": 14,
-  "minVersionCode": 14,
-  "apkUrl": "https://github.com/aaalabadi87/edc-calls-updates/releases/download/v1.2.1/edc-calls-arm64.apk",
-  "sha256": "69cf96112e59884f454838cb989e488226d10efd8f2f57d7b123d90a70e64ace",
+  "versionName": "1.2.2",
+  "versionCode": 15,
+  "minVersionCode": 15,
+  "apkUrl": "https://github.com/aaalabadi87/edc-calls-updates/releases/download/v1.2.2/edc-calls-arm64.apk",
+  "sha256": "2c7a95c233ccfb051e46fa38c05459eff30b284cae5341939b60311de64f8d59",
   "signerSha256": "4e88d8f32a8bbb301003b0c69da3b0f478a176e8d05d7b8b1fcd83fa1d31e709",
-  "notes": "v1.2.1: الشعار الشفاف وسط كل الصفحات بحركة تنفّس هادئة، انتقالات صفحات محسّنة، مراجعة الصلاحيات.",
-  "publishedAt": "2026-12-05T21:34:29Z"
+  "notes": "v1.2.2: إصلاح فشل الدخول بعد التحديث وتحسين الأمان.",
+  "publishedAt": "2026-12-05T23:27:36Z"
 }
