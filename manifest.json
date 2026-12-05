@@ -1,10 +1,10 @@
 {
-  "versionName": "1.2.0",
-  "versionCode": 13,
-  "minVersionCode": 13,
-  "apkUrl": "https://github.com/aaalabadi87/edc-calls-updates/releases/download/v1.2.0/edc-calls-arm64.apk",
-  "sha256": "f11e1b10d604051792770d7870e4cd84fb16a59fa1daac0cbd5cb06d5cfcd23f",
+  "versionName": "1.2.1",
+  "versionCode": 14,
+  "minVersionCode": 14,
+  "apkUrl": "https://github.com/aaalabadi87/edc-calls-updates/releases/download/v1.2.1/edc-calls-arm64.apk",
+  "sha256": "69cf96112e59884f454838cb989e488226d10efd8f2f57d7b123d90a70e64ace",
   "signerSha256": "4e88d8f32a8bbb301003b0c69da3b0f478a176e8d05d7b8b1fcd83fa1d31e709",
-  "notes": "v1.2.0: دخول واحد بالبريد وكلمة المرور، تغيير كلمة المرور داخل التطبيق، معاينة الصور، ملفات HTML للمطور فقط، مراقبة السيرفر.",
-  "publishedAt": "2026-12-05T21:14:45Z"
+  "notes": "v1.2.1: الشعار الشفاف وسط كل الصفحات بحركة تنفّس هادئة، انتقالات صفحات محسّنة، مراجعة الصلاحيات.",
+  "publishedAt": "2026-12-05T21:34:29Z"
 }
