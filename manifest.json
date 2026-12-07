@@ -3,7 +3,7 @@
   "versionCode": 19,
   "minVersionCode": 1,
   "apkUrl": "https://github.com/aaalabadi87/edc-calls-updates/releases/download/v1.4.0/edc-calls-arm64.apk",
-  "sha256": "525de1260bfeb2cb05706a7401d0ebd3dfc07ff0988ba5e90aaaa137ccab4057",
+  "sha256": "1f52027629a171929b4fdf5a337f92e0bb327080b6f2c3e2ac854cecb4d40b13",
   "signerSha256": "4e88d8f32a8bbb301003b0c69da3b0f478a176e8d05d7b8b1fcd83fa1d31e709",
   "notes": "v1.4.0: استقبال المكالمات والإشعارات عبر FCM حتى لو كان التطبيق مغلقاً، تقوية أمان الخادم، ونسخ احتياطي يومي خارج الجهاز.",
   "publishedAt": "2026-12-07T19:20:00.000Z"
