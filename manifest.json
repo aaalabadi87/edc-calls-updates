@@ -1,10 +1,10 @@
 {
-  "versionName": "1.4.0",
-  "versionCode": 19,
-  "minVersionCode": 1,
-  "apkUrl": "https://github.com/aaalabadi87/edc-calls-updates/releases/download/v1.4.0/edc-calls-arm64.apk",
-  "sha256": "1f52027629a171929b4fdf5a337f92e0bb327080b6f2c3e2ac854cecb4d40b13",
+  "versionName": "1.5.2",
+  "versionCode": 22,
+  "minVersionCode": 21,
+  "apkUrl": "https://github.com/aaalabadi87/edc-calls-updates/releases/download/v1.5.2/edc-calls-arm64.apk",
+  "sha256": "5cac2b927a4e810c26b6db9f18b446560245dc49ee89295789f44b1509b07751",
   "signerSha256": "4e88d8f32a8bbb301003b0c69da3b0f478a176e8d05d7b8b1fcd83fa1d31e709",
-  "notes": "v1.4.0: استقبال المكالمات والإشعارات عبر FCM حتى لو كان التطبيق مغلقاً، تقوية أمان الخادم، ونسخ احتياطي يومي خارج الجهاز.",
-  "publishedAt": "2026-12-07T19:20:00.000Z"
+  "notes": "Refreshed login design, animated training yard with company mark and signal lighting, logo-fill loading and motion polish.",
+  "publishedAt": "2026-12-08T04:13:51.904Z"
 }
