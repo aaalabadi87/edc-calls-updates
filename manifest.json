@@ -3,8 +3,8 @@
   "versionCode": 22,
   "minVersionCode": 21,
   "apkUrl": "https://github.com/aaalabadi87/edc-calls-updates/releases/download/v1.5.2/edc-calls-arm64.apk",
-  "sha256": "65cd35ec220970085441abcbc87a538a78147a1fde4fc533ebd1a3f405ec8525",
+  "sha256": "614abb5ec690adabd8cc272da18eafbe4d2a49f58fc94a3c0b2526a8bae0cbf1",
   "signerSha256": "4e88d8f32a8bbb301003b0c69da3b0f478a176e8d05d7b8b1fcd83fa1d31e709",
-  "notes": "Smooth five-second car pass with the requested green signal flash and a single white headlight pulse; refreshed logo presentation and lighting.",
-  "publishedAt": "2026-12-08T04:26:25.180Z"
+  "notes": "Smooth five-second car pass. Green LED flashes at the signal bar and the white headlights pulse once as the car enters the scene.",
+  "publishedAt": "2026-12-08T04:38:21.459Z"
 }
